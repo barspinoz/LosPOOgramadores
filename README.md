@@ -1,11 +1,11 @@
 # LosPOOgramadores
 
-esta es una prueba para ver si funciona
+Para compilar el proyecto en GNU+Linux/macOS:
+```
+javac -d out -sourcepath src $(find src -name "*.java")
+```
 
-Cliente debe tener: getNombre
-Para el menú de cliente la clase se llama MenuCliente. LLamar a las clases del menu como:
-    CarteleraDisponible
-    ,GestorCartelera: listarPeliculasProgramadas(). Pelicula:getTituli() y getGeneros()
-    MenuBoletos,
-    MenuDulceria,
-    GestorNotificaciones
+Y para ejecutarlo:
+```
+java -cp out cine.main.SistemaCine
+```
